@@ -99,15 +99,25 @@ DSH 的项目记忆插件，与 Claude Code 共用同一批记忆文件：一条
 
 合并后的来源原件保存在 `memory/.cmmr/trash/`，生效来源的旧索引行同步移除。重复项归档不会产生错误记忆墓碑。
 
-## 安装到 profile
+## 安装
 
-依赖 dsh 核心包走 peerDependencies，装进 profile 必须用 `file:` 指向 tgz，不能用 `link:`（会产生第二份 `dsh-scope`）。
+DSH 插件页的安装框填：
 
-1. 打包：`npm run build && npm pack`，把 tgz 复制到 `~/.dsh/local-packages/`。
-2. 在 profile 的 `package.json` 里：
-   - `dependencies` 加 `"@smalltailqwq/dsh-cmmr": "file:C:/Users/<you>/.dsh/local-packages/smalltailqwq-dsh-cmmr-0.3.5.tgz"`
-   - `dsh.profile.bundles` 加 `"@smalltailqwq/dsh-cmmr"`
-3. 在 profile 目录运行 `npx pnpm@10.33.2 install`，重启 DSH。
+```
+github:Small-tailqwq/dsh-cmmr
+```
+
+或用命令行（`<name>` 换成自己的 profile）：
+
+```
+dsh plugin --profile <name> add github:Small-tailqwq/dsh-cmmr
+```
+
+仓库自带构建好的 `dist/`，安装时不需要批准构建脚本。想固定版本，在地址后加 `#<commit>`。
+
+### 本地 tgz
+
+开发时装自己改过的版本：`npm run build && npm pack`，再在插件页安装框填 tgz 的绝对路径。不要用 `link:` 指向 checkout，会产生第二份 `dsh-scope`。
 
 ## 开发
 
@@ -117,6 +127,8 @@ npm test          # vitest
 npm run typecheck
 npm run build     # tsdown → dist/index.mjs（yaml 打进包里）+ dist/client.cjs（插件页配置表单）
 ```
+
+改了 `src/` 后要重新构建并把 `dist/` 一起提交，GitHub 安装用的就是仓库里的 `dist/`。
 
 ## 后续
 
