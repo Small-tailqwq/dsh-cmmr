@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Project memory",
+    "description": "Shared with Claude Code: one fact per Markdown file, writes checked by code, and only the index injected into the session.",
+    "detail": "docs/DETAIL.md"
+  }
+}

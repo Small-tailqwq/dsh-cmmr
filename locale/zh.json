@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "项目记忆",
+    "description": "与 Claude Code 共用记忆文件：一条事实一个 Markdown 文件，写入经过校验，会话里只注入索引。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

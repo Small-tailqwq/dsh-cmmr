@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <!-- 记忆卡片：一条事实一个文件 -->
+  <rect x="5" y="6.5" width="21" height="23" rx="4.5" stroke="#3B76D9" stroke-width="2.4"/>
+  <!-- 索引行 -->
+  <path d="M10.5 13.5h7M10.5 18h11.5M10.5 22.5h5" stroke="#9DB9E8" stroke-width="2" stroke-linecap="round"/>
+  <!-- 写入闸门：校验通过 -->
+  <path d="M20 25.6l2.8 2.8 5.6-7" stroke="#3B76D9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,4 @@
+# 本 bundle 只装一行。要改配置就在 profile 自己的 cordis.patch.yml 里按 id 覆盖 config。
+- insert:
+    - id: cmmr
+      name: "@smalltailqwq/dsh-cmmr"
